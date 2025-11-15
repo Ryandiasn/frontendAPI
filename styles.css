@@ -1,0 +1,170 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', Arial, sans-serif;
+    background: #222;
+    color: #fff;
+}
+
+header {
+    width: 100%;
+    background: #101020;
+    padding: 16px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+}
+
+.login-container {
+    display: flex;
+    gap: 12px;
+}
+
+.login-container input {
+    padding: 8px;
+    border-radius: 4px;
+    border: none;
+    outline: none;
+    background: #191932;
+    color: #fff;
+}
+
+.login-container button {
+    padding: 8px 16px;
+    background: #e62429;
+    color: #fff;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+.login-container button:hover {
+    background: #b71c1c;
+}
+
+.banner {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(90deg,#e62429 0%,#222 100%);
+    height: 220px;
+    margin-bottom: 32px;
+}
+
+.banner img {
+    max-height: 180px;
+    object-fit: contain;
+}
+
+
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  padding-bottom: 40px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto; 
+}
+
+
+.card {
+    background: #1c1c2c;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+    width: 290px;
+    transition: transform 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card-img {
+    width: 100%;
+    height: 180px;
+    background: #e62429;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 18px;
+}
+
+.card-title {
+    font-size: 1.3em;
+    color: #e62429;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.card-desc {
+    font-size: 1em;
+    color: #bbb;
+}
+
+.banner {
+    background: url('img/miranha.jpg') center/cover no-repeat, linear-gradient(90deg,#e62429 0%,#222 100%);
+    height: 220px;
+    width: 100%;
+
+}
+
+.text-below-cards {
+    max-width: 900px;
+    margin: 32px auto 60px auto;
+    color: #ccc;
+    font-size: 1.1em;
+    text-align: left; 
+    padding: 0 16px;
+    line-height: 1.5;
+}
+
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+}
+
+
+
+footer {
+    width: 100%;
+    background: #101020;
+    color: #ccc;
+    text-align: center;
+    padding: 18px 0 12px 0;
+    font-size: 1em;
+    letter-spacing: 0.5px;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.3);
+    margin-top: 32px;
+}
+
+.footer-content {
+    margin: 0 auto;
+    max-width: 650px;
+}
